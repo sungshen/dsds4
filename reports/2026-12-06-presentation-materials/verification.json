@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "date_kst": "2026-12-06",
+  "scope": "Source copies, result arithmetic, branch ancestry, authored top-level Markdown/HTML local links; historical branch-document links retain original repository paths. No new model or observation processing",
+  "paired_comparisons": 20,
+  "nondummy_pairs": 16,
+  "AP_improved": 9,
+  "errors_reduced": 14,
+  "model_conditions": 40,
+  "evaluation_rows_per_year_per_condition": 654856,
+  "contributor_rows": 4,
+  "sources": 29,
+  "links_checked": 122,
+  "broken_local_links": [],
+  "repository_only_links": [
+    {
+      "file": "README.md",
+      "target": "../DSDS4_발표근거자료_20261206.zip",
+      "portable_zip": false
+    }
+  ],
+  "png_assets": [
+    {
+      "file": "figures/accuracy_date_bootstrap.png",
+      "width": 1800,
+      "height": 1260
+    },
+    {
+      "file": "figures/l2g_position_check.png",
+      "width": 1650,
+      "height": 682
+    },
+    {
+      "file": "figures/E3_rgb.png",
+      "width": 1152,
+      "height": 720
+    },
+    {
+      "file": "figures/E2_sar.png",
+      "width": 1152,
+      "height": 720
+    },
+    {
+      "file": "figures/AP_2024.png",
+      "width": 2340,
+      "height": 810
+    },
+    {
+      "file": "figures/AP_2025.png",
+      "width": 2340,
+      "height": 810
+    },
+    {
+      "file": "figures/E4_sar.png",
+      "width": 1152,
+      "height": 720
+    },
+    {
+      "file": "figures/E3_quality.png",
+      "width": 1152,
+      "height": 720
+    },
+    {
+      "file": "figures/l2g_monthly_quality.png",
+      "width": 1800,
+      "height": 1260
+    },
+    {
+      "file": "figures/errors_2025.png",
+      "width": 2340,
+      "height": 810
+    },
+    {
+      "file": "figures/errors_2024.png",
+      "width": 2340,
+      "height": 810
+    }
+  ],
+  "existing_pptx_sha256": "35fff68ce71227a0b567508f19ea8ed2542d63097ae269285d9703ca1a7f870f",
+  "private_chat_images_not_distributed": true,
+  "actual_messages_sent": false,
+  "distribution_scope": "Prepared GitHub presentation package; remote commit state is verified separately after publication"
+}

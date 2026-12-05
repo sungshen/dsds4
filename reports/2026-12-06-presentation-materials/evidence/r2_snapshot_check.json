@@ -1,0 +1,8 @@
+{
+  "checked_at_utc": "2026-12-05T11:56:42.046695+00:00",
+  "expected_objects": 711,
+  "matched_objects": 711,
+  "other_gold_objects": 0,
+  "scope": "Fresh full Gold-prefix list, compare key/size/ETag for every input; local bytes independently SHA-256 verified",
+  "status": "PASS"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "numeric_rows": 2601629,
+  "duplicate_keys": 0,
+  "target_missing": 0,
+  "source_label_definition": "Team 1 damage_occurrence, untouched",
+  "positive_damage_flag_without_event_id": 1,
+  "positive_onset_without_event_id": 1,
+  "weather_features": [
+    "temperature",
+    "pressure",
+    "humidity",
+    "rainfall"
+  ],
+  "labels_and_event_identifiers_excluded_from_inputs": true,
+  "damage_amount_unit": "unverified, excluded from feature set and no damage-amount summation",
+  "cloud_qc": "unverified, no cloud-free claim",
+  "observation_availability": "unknown release time, retrospective observation-date experiment"
+}

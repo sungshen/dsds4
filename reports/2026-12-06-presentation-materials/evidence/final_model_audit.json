@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "cases": 40,
+  "paired_comparisons": 20,
+  "all_expected_years": [
+    2024,
+    2025
+  ],
+  "all_expected_protocols": [
+    "split11",
+    "pooled"
+  ],
+  "all_expected_models": [
+    "dummy",
+    "logistic",
+    "forest",
+    "xgboost",
+    "cnn"
+  ],
+  "same_evaluation_keys_within_year": true,
+  "target_labels_match_numeric_source": true,
+  "predictions_verified_from_saved_files": true,
+  "run_fingerprint": "338abe7131133ca47ed0015cae903fcbb47f013d3900ba912a7e81a11d889273"
+}

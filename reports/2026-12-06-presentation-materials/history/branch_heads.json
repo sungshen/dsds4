@@ -1,0 +1,23 @@
+{
+  "observed_date_kst": "2026-12-06",
+  "repository": "sungshen/dsds4",
+  "remote_verification": "Historical snapshot before this material publication: GitHub branches API read on 2026-12-06; all three heads matched local origin refs at capture",
+  "source": "https://api.github.com/repos/sungshen/dsds4/branches?per_page=100",
+  "branches": [
+    {
+      "branch": "master",
+      "sha": "ad50d5784cf7adb3cc9546205e52377b090c5ccf",
+      "included_in_master": true
+    },
+    {
+      "branch": "ngii-ard-2025",
+      "sha": "5fa540e5aa20b796d2bef314ea37c6a910ae1b15",
+      "included_in_master": true
+    },
+    {
+      "branch": "viirs-l2g-silver-2024h2",
+      "sha": "cdb61f5d05a0f2cd507be2ffc6d930f6f0b4c06b",
+      "included_in_master": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "rows": 2601629,
+  "columns": [
+    "dong_code",
+    "date",
+    "temperature",
+    "pressure",
+    "humidity",
+    "rainfall",
+    "damage_occurrence",
+    "damage_flag"
+  ],
+  "source_sha256": "785dd9de0e58e04e6f58ab6b28789dffcb646ce89c5c58f7f7c003552d1853f7",
+  "comparison": "All keys and labels exact; all model float32 weather inputs exact, not a sample",
+  "float64_csv_parser_rounding_is_recorded": true,
+  "checks": {
+    "temperature": {
+      "float64_exact": true,
+      "float64_differing_values": 0,
+      "max_float64_absolute_difference": 0.0,
+      "model_float32_exact": true
+    },
+    "pressure": {
+      "float64_exact": true,
+      "float64_differing_values": 0,
+      "max_float64_absolute_difference": 0.0,
+      "model_float32_exact": true
+    },
+    "humidity": {
+      "float64_exact": true,
+      "float64_differing_values": 0,
+      "max_float64_absolute_difference": 0.0,
+      "model_float32_exact": true
+    },
+    "rainfall": {
+      "float64_exact": true,
+      "float64_differing_values": 0,
+      "max_float64_absolute_difference": 0.0,
+      "model_float32_exact": true
+    },
+    "damage_occurrence": {
+      "exact": true
+    },
+    "damage_flag": {
+      "exact": true
+    }
+  }
+}

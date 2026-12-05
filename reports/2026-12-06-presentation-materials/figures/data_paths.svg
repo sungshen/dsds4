@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#60758c"/></marker></defs>
+<rect width="1200" height="590" fill="#f5f8fc" rx="20"/>
+<g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" fill="#132b43">
+<text x="40" y="46" font-size="27" font-weight="700">자료별 실제 처리·활용 경로</text>
+<text x="40" y="76" font-size="16" fill="#536b82">2026-12-06 · 시험 제품, 현재 모델 입력, 사후 사례를 구분</text>
+<g fill="#fff" stroke="#d1deeb" stroke-width="2"><rect x="35" y="106" width="350" height="414" rx="16"/><rect x="425" y="106" width="350" height="414" rx="16"/><rect x="815" y="106" width="350" height="414" rx="16"/></g>
+<text x="58" y="143" font-size="22" font-weight="700">NASA 초기 시험</text><text x="58" y="171" font-size="17">정유경 · L2G 지표반사도</text>
+<text x="58" y="208" font-size="17">3위성 · 서울 · 2024년 하반기</text><text x="58" y="236" font-size="17">536관측 × 425동</text>
+<path d="M210 252V280" stroke="#60758c" stroke-width="2" marker-end="url(#a)"/>
+<text x="58" y="311" font-size="17">면적 가중 crop · QA v1→v2</text><text x="58" y="339" font-size="17">standard / strict · 지수 검토</text>
+<rect x="56" y="385" width="306" height="98" rx="12" fill="#edf3fb"/>
+<text x="72" y="416" font-size="17" font-weight="700">방법·품질 시험의 근거</text><text x="72" y="446" font-size="16">현재 I05 입력·QA와 구분</text>
+<text x="448" y="143" font-size="22" font-weight="700">NASA 전체 수집 → 모델</text><text x="448" y="171" font-size="17">성신 · I05 밝기온도</text>
+<text x="448" y="208" font-size="17">R2 Bronze → Silver → Gold</text><text x="448" y="236" font-size="17">2024~25 · 711게시일 / 20결측일</text>
+<path d="M600 252V280" stroke="#60758c" stroke-width="2" marker-end="url(#a)"/>
+<text x="448" y="311" font-size="17">동·날짜 통계 + 1팀 수치 자료</text><text x="448" y="339" font-size="17">동일 학습 설정 · 40조건 비교</text>
+<rect x="446" y="385" width="306" height="98" rx="12" fill="#e3f3ef"/>
+<text x="462" y="416" font-size="17" font-weight="700">AP·오답·FP/FN 분석</text><text x="462" y="446" font-size="16">시계열 1D CNN · 구름 QC 미완료</text>
+<text x="838" y="143" font-size="22" font-weight="700">사건 조사 → 영상 사례</text><text x="838" y="171" font-size="17">최윤정 사건 · 정유경·이윤선 ARD</text>
+<text x="838" y="208" font-size="17">7사건 · NGII 목록·XML·제약</text><text x="838" y="236" font-size="17">Drive 원본은 Sentinel 계열</text>
+<path d="M990 252V280" stroke="#60758c" stroke-width="2" marker-end="url(#a)"/>
+<text x="838" y="311" font-size="17">17제품 · 50TIF 체크섬·픽셀 검수</text><text x="838" y="339" font-size="17">RGB / SAR / 원래 격자 mask</text>
+<rect x="836" y="385" width="306" height="98" rx="12" fill="#fff2dc"/>
+<text x="852" y="416" font-size="17" font-weight="700">사건 중·후 공간 사례 확인</text><text x="852" y="446" font-size="16">현재 40조건 모델에는 미투입</text>
+<text x="40" y="557" font-size="16" fill="#536b82">GK2A 731대표 관측·서울425동 crop은 별도 확보 자료이며 본 모델 입력에는 포함하지 않음.</text>
+</g></svg>

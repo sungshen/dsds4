@@ -1,5 +1,9 @@
 # DSDS 관측 데이터
 
+**2026-12-06 모델 비교·발표:** [팀 작업·시행착오·결과 자료](reports/2026-12-06-presentation-materials/README.md) · [14장 발표 구성안](reports/2026-12-06-presentation-materials/발표_구성안.md) · [전체 자료 ZIP](reports/DSDS4_발표근거자료_20261206.zip)
+
+1팀 수치 자료와 R2 VIIRS 통계를 결합한 2024·2025년 연도별 40조건 비교와 기존 결과 PPTX·PDF를 공유합니다. Dummy를 제외한 16쌍에서 AP는 9개 개선됐으며, 전체 오답과 피해 미탐의 차이도 함께 기록했습니다. ARD는 실제 영상 검수·공간 사례로 사용했습니다.
+
 **2026-11-26 자료 인계:** [수집·정제·공유 안내서](docs/DATA_HANDOFF.md) · [변수 정의서](docs/VARIABLES.md) · [센서별 검사·목록](reports/2026-11-26-data-handoff/)
 
 주 과제는 사건 전후 위성 관측과 수치 기상·환경 자료를 결합한 실제 피해 규모 추정입니다. 기존 관측·Bronze·Silver·Gold를 재사용하며 추가 대규모 수집은 하지 않습니다.

@@ -1,0 +1,30 @@
+﻿source_id,kind,title,location,checked_scope
+S01,노션,4조 가이드라인과 시행착오 일지,https://app.notion.com/p/4-63648d14af5e820689e1818ca5525e0b,공개 UI 읽기; 당시 상태를 최신 완료로 소급하지 않음
+S02,노션,데이터 확인 및 역할 분담,https://app.notion.com/p/2-d0648d14af5e838bbc3881ac931f51c5,초기 역할과 대안 원천 토의; 현재 역할은 사용자 직접 설명 우선
+S03,노션,NASA VIIRS 초기 진행상황,https://app.notion.com/p/NASA_VIIRS_-_-57248d14af5e82cd9667019f7c1afb68,7월 81관측 시험; 이후 하반기 브랜치와 시점 구분
+S04,노션,폭우 사건 확인,https://app.notion.com/p/3-1-ea148d14af5e822bad2c01bbdc800a18,7개 대표 사건; 2024년18행·2025년33행 사건지역 출처 표. 원문 뉴스 전체를 재검증한 것은 아님
+S05,노션,폭우 사건 ARD 원본,https://app.notion.com/p/3-2-ARD-1f548d14af5e8396a84e810793132e92,초기 검색·다운로드 후보 상태; 이후 실제 대장과 구분
+S06,사용자 제공 카톡,KakaoTalk_Snapshot_20261206_015657.png,evidence/기록_대조_메모.md,초기 시험·공동 수집·지역 분담·Sentinel 시도; 원문 이미지 배포 제외
+S07,사용자 제공 카톡,KakaoTalk_Snapshot_20261206_015658_1.png,evidence/기록_대조_메모.md,관측 범위 수정·1팀 결과와 원본 구분·Drive 전달; 원문 이미지 배포 제외
+S08,현재 대화,사용자가 직접 확인한 실제 역할,history/contributions.csv,NASA 테스트 정유경/전체 수집 성신/사건 최윤정/ARD 정유경·이윤선
+S09,Git,원격 브랜치·커밋과 변경 파일,history/branch_heads.json,GitHub API 3개 head 확인; 로컬 Git 객체로 병합 여부·변경 이력 대조
+S10,Git 브랜치,L2G 시험 인계·Bronze·Silver,https://github.com/sungshen/dsds4/blob/cdb61f5d05a0f2cd507be2ffc6d930f6f0b4c06b/docs/HANDOFF_viirs_local.md,기존 원본/파생 이미지 전수 재다운로드 없이 코드·표·검사 기록 확인; evidence/l2g 사본
+S11,Git 브랜치,NGII 검색·다운로드·XML 이력,https://github.com/sungshen/dsds4/blob/5fa540e5aa20b796d2bef314ea37c6a910ae1b15/docs/%ED%8F%AD%EC%9A%B0%EC%A7%80%EC%97%AD_%ED%96%89%EC%A0%95%EB%8F%99_%EC%A0%84%EC%88%98%EB%AA%A9%EB%A1%9D_%EC%A7%84%ED%96%89%ED%98%84%ED%99%A9.md,대장·원천 메타데이터의 이력이며 원본 현 접근·픽셀 QC와 구분; evidence/ngii 사본
+S12,Git master,11/26 기준 저장소 데이터 구성,https://github.com/sungshen/dsds4/blob/ad50d5784cf7adb3cc9546205e52377b090c5ccf/README.md,발표 자료 게시 전 master의 인계 상태를 고정 커밋으로 보존
+S13,Git master,11/23 검수와 오류 수정,https://github.com/sungshen/dsds4/blob/ad50d5784cf7adb3cc9546205e52377b090c5ccf/docs/VERIFICATION.md,회귀 검사·원본 확인·플랫폼 실제 검수의 당시 범위; evidence/master_verification.md
+S14,Git master,11/26 통합 인계 검사,https://github.com/sungshen/dsds4/blob/ad50d5784cf7adb3cc9546205e52377b090c5ccf/reports/2026-11-26-data-handoff/summary.json,기존 자료 검사·목록·단위·제약. 구름 QC·공식 피해 규모 결합 미완료
+S15,Git master,전체 Gold 바이트·실제 내용 검사,https://github.com/sungshen/dsds4/blob/ad50d5784cf7adb3cc9546205e52377b090c5ccf/reports/2026-11-26-data-handoff/gold/gold_validation_summary.json,711파일·7043394행 검사. Bronze/Silver 내용 재스캔·구름 QC 미수행
+S16,사용자 첨부 보고서,SSH 복구·VIIRS 품질 원인과 재구축 기술 보고서,evidence/기록_대조_메모.md,당시 기본 검사와 재구축 진행 보고; 키·명령·원문 전체 미포함
+S17,연결된 ChatGPT 대화,서버 콘솔 긴 명령어 입력,evidence/기록_대조_메모.md,ID 6b02f02a-05e0-83e8-87ba-dcd066bc4099; 조회 가능한 관련 메시지 검토; 실제 수정 검증 S13
+S18,연결된 ChatGPT 대화,데이터 전달 검증,evidence/기록_대조_메모.md,ID 6b12806f-cac4-83ee-9056-969373e6bbcc; 결과·설정과 수치 원본의 구분
+S19,완료 실험 설명 사본,1팀 설정 일치 실험 설명,evidence/model_experiment_README.md,완료 실험 설명의 원문 사본. 원본 함수·파라미터·CSV 읽기·기간 분할·실제 센서와 원래 결과 위치
+S20,완료 실험 로컬,완료 기록과 독립 예측 검증,evidence/model_completion.json,40조건·20쌍·120학습 모델·140출력·26194240반복 예측 행; final_model_audit.json 동봉
+S21,완료 실험 로컬,예측으로 계산한 비교·전체 평가 지표,metrics/paired_comparison.csv,20쌍 및 all_test_metrics.csv의40조건. Dummy 제외 AP9/16·오답14/16 직접 재계산
+S22,완료 실험 로컬,원래 1팀 학습 설정 대조,evidence/training_settings_match.json,학습 설정 일치; 원래 모든 환경 비트 단위 일치 아님
+S23,완료 실험 로컬,12/5 실제 R2 Gold 입력 재대조,evidence/r2_snapshot_check.json,711 key/size/ETag 전수 비교와 검증된 로컬 바이트 재사용
+S24,실제 Drive 영상 및 로컬 검수,7사건 Sentinel 원본·마스크 확인,evidence/ard_audit.json,Drive 11HfONjPlDtiLH7X4E3Igjh17AfoHwQsy;17제품50TIF체크섬·픽셀 검수; 모델 투입 아님
+S25,추가 수치 패널,panel_daily_v2 24개월 대조,evidence/numeric_panel_comparison.json,Drive 1W7vMDdLUTl1MgVia9-EEVkeqmqnMosHS;키·정답 일치·미세 반올림 차이; 원래 CSV 모델 유지
+S26,기존 발표 결과,21장 PPTX·PDF·대본,presentation/DSDS_위성결합_1팀설정일치_2024_2025.pptx,검수 완료 파일 내용 그대로 재사용; 본 자료집이 전체 팀 통합 최종 슬라이드를 새로 만든 것은 아님
+S27,현재 대화의 수업 안내,사건 전후 실제 피해 규모 추정·추가 대규모 수집보다 정리 우선,발표_근거자료.md,제공된 공통 수업 안내의 목표. 현재 분류 비교와 구분
+S28,완료 실험 로컬,정답·입력 누수·자료 품질 검사,evidence/data_quality_audit.json,첫 피해 기록일 분류. 피해 금액은 입력 제외; 구름·제공시각 미확인
+S29,1팀 제공 결과와 원본 코드,기존 10개 실행·학습 함수와 수치 입력 대조,evidence/matched_numeric_source_check.json,실제 기존 결과·원본 함수는 modeling/team1_viirs_matched_20261205 안에 보존; 가중치 동일 주장 없음

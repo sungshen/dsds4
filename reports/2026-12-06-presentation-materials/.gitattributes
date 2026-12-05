@@ -1,0 +1,5 @@
+# Preserve exact bytes so file_manifest.csv also verifies after a Git clone.
+* -text
+*.pdf binary
+*.pptx binary
+*.png binary

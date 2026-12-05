@@ -1,0 +1,165 @@
+슬라이드 1
+
+위성 관측을 추가하면 같은 행정동과 날짜의 피해 발생 분류가 좋아지는지 확인했습니다. 정답을 바꾸지 않고 입력만 달리했습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/paired_comparison.csv; config.json; validation/final_model_audit.json
+
+--------------------
+
+슬라이드 2
+
+AP 향상은 피해 예측 점수의 순위가 개선됐다는 의미입니다. 임계값 0.5에서의 오답 감소까지 자동으로 의미하지는 않습니다. 여러 모델의 예측은 같은 행을 반복하므로 16개를 독립 실험으로 해석하지 않습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/paired_comparison.csv, dummy 제외 16행
+
+--------------------
+
+슬라이드 3
+
+정답은 재난번호·행정동별 첫 피해 기록일을 나타내는 1팀의 damage_occurrence이며 실제 재난 시작 시각 또는 모든 피해 기록일의 여부와 구분합니다. 표의 피해 양성은 각 연도 원본 전체의 해당 정답 수입니다. 다음 성능 슬라이드의 분모는 7~12월 평가 구간만이므로 이 수와 다릅니다. 피해액은 입력과 정답에서 모두 제외했습니다.
+
+근거: validation/input_manifest.json; validation/variable_dictionary.csv; validation/data_quality_audit.json; panel_v2/source/README.md
+
+--------------------
+
+슬라이드 4
+
+결합은 코드와 날짜가 일치하는지의 검증입니다. 이 검증만으로 행정동 경계의 공간적 일치나 모델 성능 향상을 증명할 수는 없습니다. 원천 제품이 없는 날짜와 경계 코드 차이를 별도 집계했습니다.
+
+근거: validation/join_coverage.csv; validation/missing_join_reasons.csv; validation/r2_snapshot_check.json; validation/gold_source_checks.csv
+
+--------------------
+
+슬라이드 5
+
+두 프로토콜의 하반기 평가 키는 연도 안에서 완전히 같습니다. pooled는 앞선 평가 월의 정답을 그 다음 학습에 사용하는 순차 갱신 실험입니다. 지표는 6개 월별 모델의 예측을 하반기 전체로 합쳐 계산하며 월별 AP의 평균이 아닙니다. 고정 모델의 장기 일반화와 구분합니다.
+
+근거: config.json; outputs/2024/evaluation_keys.json; outputs/2025/evaluation_keys.json; outputs/*/*/fold_*/split.json
+
+--------------------
+
+슬라이드 6
+
+VIIRS 입력은 Gold의 밝기온도 통계입니다. CNN은 이를 7일 시계열로 처리합니다. 기상 인코더는 원래 5 epochs와 최대 20만 행 제한을 적용합니다. 위성 인코더는 학습 구간 관측 전체에 200 epochs, batch 64를 적용합니다. 관측 여부 표시도 함께 추가했으므로 순수 영상 내용과 관측 유무의 기여를 분리하는 실험으로 해석하지 않습니다. 사건별 Sentinel 원본 검수는 뒤에서 별도 제시합니다.
+
+근거: config.json; run_models.py; protocol_original/src/encoder.py; protocol_original/src/cnn.py
+
+--------------------
+
+슬라이드 7
+
+원래 설정은 공유한 10개 model_config.yaml에서 대조했습니다. 학습 하이퍼파라미터와 원본 학습 함수를 유지합니다. 원래 환경은 Logistic의 Python 3.12/pandas 2.2/sklearn 1.8과 나머지 모델의 Python 3.14/pandas 3.1/sklearn 1.9로 나뉘었습니다. 새 쌍 비교는 Logistic CPU 계열 버전으로 통일했으며 모든 과거 환경의 비트 단위 복제를 주장하지 않습니다. 반복 상한을 올려 점수를 조정하지 않았습니다.
+
+근거: validation/training_settings_match.json; validation/matched_numeric_source_check.json; validation/convergence_summary.csv; panel_v2/source/comparison.json
+
+--------------------
+
+슬라이드 8
+
+위성 추가가 항상 이득을 주는 것은 아닙니다. 왼쪽은 양성의 순위 성능이고 오른쪽은 고정 임계값에서의 정밀도·재현율 조화평균입니다. Dummy는 모든 행을 음성으로 분류하므로 F1이 0입니다. 이 실험은 매개변수 탐색 없이 한 seed로 실행했습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/paired_comparison.csv; /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/metrics.csv, 2024 split11
+
+--------------------
+
+슬라이드 9
+
+위성 추가가 항상 이득을 주는 것은 아닙니다. 왼쪽은 양성의 순위 성능이고 오른쪽은 고정 임계값에서의 정밀도·재현율 조화평균입니다. Dummy는 모든 행을 음성으로 분류하므로 F1이 0입니다. 이 실험은 매개변수 탐색 없이 한 seed로 실행했습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/paired_comparison.csv; /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/metrics.csv, 2024 pooled
+
+--------------------
+
+슬라이드 10
+
+위성 추가가 항상 이득을 주는 것은 아닙니다. 왼쪽은 양성의 순위 성능이고 오른쪽은 고정 임계값에서의 정밀도·재현율 조화평균입니다. Dummy는 모든 행을 음성으로 분류하므로 F1이 0입니다. 이 실험은 매개변수 탐색 없이 한 seed로 실행했습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/paired_comparison.csv; /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/metrics.csv, 2025 split11
+
+--------------------
+
+슬라이드 11
+
+위성 추가가 항상 이득을 주는 것은 아닙니다. 왼쪽은 양성의 순위 성능이고 오른쪽은 고정 임계값에서의 정밀도·재현율 조화평균입니다. Dummy는 모든 행을 음성으로 분류하므로 F1이 0입니다. 이 실험은 매개변수 탐색 없이 한 seed로 실행했습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/paired_comparison.csv; /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/metrics.csv, 2025 pooled
+
+--------------------
+
+슬라이드 12
+
+양성 오탐과 미탐을 모두 세었습니다. 일부 오답을 고쳤다는 사례만으로 전체 개선을 주장하지 않고 새로 생긴 오류까지 같은 분모에서 대조했습니다. 각 모델별 수치 단독 오답 원본을 별도 Parquet으로 저장했습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/paired_comparison.csv; /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/errors/2024_*_baseline_errors_only.parquet
+
+--------------------
+
+슬라이드 13
+
+양성 오탐과 미탐을 모두 세었습니다. 일부 오답을 고쳤다는 사례만으로 전체 개선을 주장하지 않고 새로 생긴 오류까지 같은 분모에서 대조했습니다. 각 모델별 수치 단독 오답 원본을 별도 Parquet으로 저장했습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/paired_comparison.csv; /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/errors/2025_*_baseline_errors_only.parquet
+
+--------------------
+
+슬라이드 14
+
+결과가 좋거나 나쁜지와 관계없이 정해 둔 2024년 split XGBoost 쌍을 보여 줍니다. 피해를 놓치는 비용이 크다면 미탐과 재현율을 별도 기준으로 평가해야 합니다. 이 결과를 보고 임계값을 조정하지 않았습니다.
+
+근거: validation/final_model_audit.json; outputs/analysis/paired_comparison.csv; outputs/analysis/metrics.csv
+
+--------------------
+
+슬라이드 15
+
+고친 양성 미탐, 고친 음성 오탐, 새 양성 미탐, 새 음성 오탐을 함께 제시했습니다. 날짜는 KST 기준입니다. 선택 규칙을 고정한 예시이며 전반적 성능은 앞선 전수 비교표에서 판단합니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/representative_error_examples.csv; /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/errors/*_errors_with_weather_satellite.parquet
+
+--------------------
+
+슬라이드 16
+
+50개 TIF의 체크섬이 제공된 영상정보 표와 모두 일치했습니다. 17개 제품의 실제 raster를 읽어 좌표계, band, 격자, nodata와 분모를 확인했습니다. 영역 덮음은 제공자가 가정한 사건 영역에 대해 계산해 제공한 값이며 공식 피해 범위의 검증값은 아닙니다. 기존 ngii-ard-2025 브랜치에는 국토위성 목록/XML이 있고, 이번 공유 원본은 Sentinel 계열입니다.
+
+근거: ard/metadata/download_checks.json; ard/derived/audit.json; ard/derived/event_summary.csv; ard/derived/scene_quality.csv
+
+--------------------
+
+슬라이드 17
+
+원본 선형 VV를 표시할 때만 10 log10으로 변환했으며 수치 검증은 원래 격자의 전체 블록을 사용했습니다. 회색 배경은 해당 그림에서 관측되지 않은 영역입니다. 10 m는 픽셀 간격이며 원천 메타데이터의 공간 분해능과 구분합니다. 오른쪽은 빈 배경을 줄이기 위해 1200px 이하 표시 마스크에서 가장 넓게 연결된 관측 영역을 기계적으로 선택했습니다. 전체 범위와 원래 통계는 보고서에 보존했으며 확대 화면에서 피해를 판정하거나 통계를 다시 계산하지 않았습니다.
+
+근거: ard/derived/presentation/view_provenance.json; ard/derived/event_02.png; ard/derived/event_04.png; ard/derived/scene_quality.csv; ard/derived/quality_masks/
+
+--------------------
+
+슬라이드 18
+
+같은 제품에서 보존된 RGB와 SCL을 같은 표시 범위로 비교합니다. 빈 배경을 줄여 관측 영역을 보여 주며, 전체 범위는 별도 보고서에 보존합니다. 표시 그림만 최근린 축소하며 원래 10/20m 픽셀과 통계는 변경하지 않았습니다. 범례는 주요 5개 분류이며 기타·눈 분류의 원본 마스크도 보존했습니다. Green/SWIR 밴드는 있으나 STAC의 BOA 보정 적용 표시와 band offset이 충돌하여 임의로 반사도를 계산하지 않았습니다. 제공된 사례 영역은 보도 기반 가정이며 공식 피해 집계 공간과 동일하다고 가정하지 않습니다.
+
+근거: ard/derived/presentation/view_provenance.json; ard/derived/event_03.png; ard/derived/event_03_quality.png; ard/derived/scene_quality/; https://sentiwiki.copernicus.eu/web/s2-processing; https://github.com/Element84/earth-search/issues/71
+
+--------------------
+
+슬라이드 19
+
+조교 안내는 사건 전후 관측으로 실제 피해 규모를 추정하는 방향입니다. 추가 패널의 정의서에서 피해액 단위는 원으로 확인했지만 결측·이상 금액과 사건별 집계를 검토해야 합니다. 이번 모델 정답은 제공된 피해 발생 분류로 유지했습니다. 관측 시각만 확인했으므로 실제 운영 예측 성능으로 표현하지 않습니다.
+
+근거: 사용자 제공 수업조교 공통 안내; panel_v2/source/README.md; panel_v2/source/column_dictionary.csv; config.json
+
+--------------------
+
+슬라이드 20
+
+원래 결과의 predictions.parquet, model_config.yaml, split_metadata.csv를 수정 없이 복사했습니다. 원래 위성 예제는 2024년 7월 17일 한 날짜였고 2025년 평가 위성 창은 0이었습니다. 기존 예측의 정답도 원본 수치 자료와 전수 대조했습니다.
+
+근거: /Users/seongsin/ite4087/proj/modeling/team1_viirs_matched_20261205/outputs/analysis/provided_team1_metrics.csv; validation/provided_result_checksums.csv; provided_results/*/tabular/split_metadata.csv
+
+--------------------
+
+슬라이드 21
+
+최종 검증은 저장된 예측에서 별도로 지표를 계산하고 원본 정답·동일 평가 키·오류 수 계산을 확인했습니다. 날짜별 재표집 구간은 날짜 선택의 불확실성만 표현합니다. 독립 사건 검증이나 여러 seed 반복을 수행했다는 의미로 사용하지 않습니다.
+
+근거: validation/final_model_audit.json; validation/paired_checks.csv; validation/r2_snapshot_check.json; outputs/run_manifest.json; outputs/analysis/report.html

@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "script_sha256": "4e39afac21fa50e6c52c4a0b2feb0c0cba3f2c97edb70c6ab4929831b57c5d88",
+  "display_views_only": true,
+  "model_inputs_and_native_quality_masks_unchanged": true,
+  "views": [
+    {
+      "event_id": "E2",
+      "product": "S1A_IW_GRDH_1SDV_20240717T093226_20240717T093252_054799_06AC4E_rtc",
+      "source_file": "ard/raw/2024/원본_레이블ARD/2024-07-17~18 경기북부 집중호우/S1_RTC/S1A_IW_GRDH_1SDV_20240717T093226_20240717T093252_054799_06AC4E_rtc/vv.tif",
+      "source_sha256": "b88e78dfbfebc39e965a54a84fcfce2b8a16f492c21d0ab11d84ce8c425ffefc",
+      "quality_mask": "ard/derived/quality_masks/S1A_IW_GRDH_1SDV_20240717T093226_20240717T093252_054799_06AC4E_rtc_quality.tif",
+      "quality_mask_sha256": "f726d572d6df02b1b99fdf92142a5665509dd3d122cd7722d40453b7a09a2ae8",
+      "crs": "EPSG:32652",
+      "display_bounds": [
+        294030.0,
+        4171110.0,
+        363780.0,
+        4239910.0
+      ],
+      "display_array_shape": [
+        986,
+        1000
+      ],
+      "display_resampling": "nearest; no statistics computed on this array",
+      "view_selection": "all observed components bounding box",
+      "full_extent_and_native_statistics_preserved": true,
+      "no_damage_label_or_model_result_used_for_view_selection": true,
+      "figures": [
+        "ard/derived/presentation/E2_sar.png"
+      ]
+    },
+    {
+      "event_id": "E3",
+      "product": "S2A_52SBD_20240923_0_L2A",
+      "source_file": "ard/raw/2024/원본_레이블ARD/2024-09-20~21 남부(경남·전남) 집중호우/S2_L2A/S2A_52SBD_20240923_0_L2A/visual.tif",
+      "source_sha256": "8221c2d342e39d2a9a656257a42ab569519da7e33d5a48e0bce1d192e5113801",
+      "quality_mask": "ard/derived/quality_masks/S2A_52SBD_20240923_0_L2A_quality.tif",
+      "quality_mask_sha256": "db56ab88b1150744ea58e745e66be6e9dd18170a510490a56698cf909ea64390",
+      "crs": "EPSG:32652",
+      "display_bounds": [
+        208820.0,
+        3790220.0,
+        309780.0,
+        3865060.0
+      ],
+      "display_array_shape": [
+        741,
+        1000
+      ],
+      "display_resampling": "nearest; no statistics computed on this array",
+      "view_selection": "all observed components bounding box",
+      "full_extent_and_native_statistics_preserved": true,
+      "no_damage_label_or_model_result_used_for_view_selection": true,
+      "figures": [
+        "ard/derived/presentation/E3_rgb.png",
+        "ard/derived/presentation/E3_quality.png"
+      ]
+    },
+    {
+      "event_id": "E4",
+      "product": "S1C_IW_GRDH_1SDV_20250718T213133_20250718T213202_003280_rtc",
+      "source_file": "ard/raw/2025/원본_레이블ARD/2025-07-16~20 충남·광주·경남·경기 집중호우/S1_RTC/S1C_IW_GRDH_1SDV_20250718T213133_20250718T213202_003280_rtc/vv.tif",
+      "source_sha256": "0cb6ec5bbb94d6d8bd4945d770a1ec7abd5c75f07a4a8ef5a3182421ee05cd1b",
+      "quality_mask": "ard/derived/quality_masks/S1C_IW_GRDH_1SDV_20250718T213133_20250718T213202_003280_rtc_quality.tif",
+      "quality_mask_sha256": "1d6973385d0b977a3b383c88c026b29d17870ff9ec904a8a462aa0931ccdcce6",
+      "crs": "EPSG:32652",
+      "display_bounds": [
+        260590.0,
+        4035140.0,
+        320970.0,
+        4107440.0
+      ],
+      "display_array_shape": [
+        1000,
+        835
+      ],
+      "display_resampling": "nearest; no statistics computed on this array",
+      "view_selection": "largest connected observed component at <=1200px display scale",
+      "full_extent_and_native_statistics_preserved": true,
+      "no_damage_label_or_model_result_used_for_view_selection": true,
+      "figures": [
+        "ard/derived/presentation/E4_sar.png"
+      ]
+    }
+  ]
+}

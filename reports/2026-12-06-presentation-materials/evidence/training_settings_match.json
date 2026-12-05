@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "python": "3.12.16",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "torch": "2.15.0",
+    "xgboost": "3.2.0"
+  },
+  "source_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "torch": "2.15.0+cpu"
+  },
+  "runtime_reference": "pooled_logistic_01",
+  "original_environments_by_run": {
+    "pooled_cnn_01": {
+      "python": "3.14.4",
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.9.1",
+        "torch": "2.15.0"
+      }
+    },
+    "pooled_dummy_01": {
+      "python": "3.14.4",
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.9.1",
+        "torch": "2.15.0"
+      }
+    },
+    "pooled_forest_01": {
+      "python": "3.14.4",
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.9.1",
+        "torch": "2.15.0"
+      }
+    },
+    "pooled_logistic_01": {
+      "python": "3.12.16",
+      "versions": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.8.0",
+        "torch": "2.15.0+cpu"
+      }
+    },
+    "pooled_xgboost_01": {
+      "python": "3.14.4",
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.9.1",
+        "torch": "2.15.0"
+      }
+    },
+    "split11_cnn_01": {
+      "python": "3.14.4",
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.9.1",
+        "torch": "2.15.0"
+      }
+    },
+    "split11_dummy_01": {
+      "python": "3.14.4",
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.9.1",
+        "torch": "2.15.0"
+      }
+    },
+    "split11_forest_01": {
+      "python": "3.14.4",
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.9.1",
+        "torch": "2.15.0"
+      }
+    },
+    "split11_logistic_01": {
+      "python": "3.12.16",
+      "versions": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.8.0",
+        "torch": "2.15.0+cpu"
+      }
+    },
+    "split11_xgboost_01": {
+      "python": "3.14.4",
+      "versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "pyarrow": "26.0.1",
+        "scikit-learn": "1.9.1",
+        "torch": "2.15.0"
+      }
+    }
+  },
+  "same_hyperparameters": true,
+  "exact_all_original_runtime_environments": false,
+  "matched_fields": [
+    "features",
+    "feature_order",
+    "seed",
+    "days",
+    "horizon",
+    "threshold",
+    "representation",
+    "encoder",
+    "cnn"
+  ],
+  "original_cnn_function": "protocol_original/src/cnn.py:fit",
+  "original_classifier_function": "protocol_original/src/models.py:tab_fit",
+  "image_encoder_epochs": 200,
+  "image_encoder_batch": 64,
+  "image_encoder_rows": "all train-window image days",
+  "approved_difference": "Each year Jan-Jun train, Jul-Dec test; pooled rolling 6 months",
+  "runtime_note": "Original runs contain two runtime families. All new paired comparisons use the supplied Logistic CPU environment release versions. Other original runs used Python 3.14.4 and newer numpy/pandas/sklearn; differences are recorded, not described as bitwise reproduction."
+}

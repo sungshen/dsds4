@@ -1,0 +1,33 @@
+{
+  "status": "CHECKED",
+  "months": 24,
+  "rows": 2601629,
+  "all_keys_exact": true,
+  "original_csv_experiment_preserved": true,
+  "target_differences": 0,
+  "damage_flag_differences": 0,
+  "weather_max_absolute_difference": {
+    "temperature": 3.552713678800501e-15,
+    "pressure": 2.2737367544323206e-13,
+    "humidity": 1.4210854715202004e-14,
+    "rainfall": 5.684341886080802e-14
+  },
+  "weather_float32_different": {
+    "temperature": 618,
+    "pressure": 46,
+    "humidity": 39,
+    "rainfall": 0
+  },
+  "declared_units": {
+    "temperature": "degC",
+    "pressure": "hPa",
+    "humidity": "percent",
+    "rainfall": "mm",
+    "damage_amount": "KRW"
+  },
+  "unit_evidence": "user-shared panel_daily_v2 column_dictionary.csv and README.md; source declaration",
+  "notes": "New amount/quality columns remain outcome data and are not added as classifier inputs.",
+  "same_model_inputs_and_labels": false,
+  "same_keys_labels_and_weather_within_1e_9": true,
+  "interpretation": "Keys and both labels exact. Weather differences are CSV/parquet floating-point rounding (max < 1e-9), recorded separately from bitwise model-input equality. The approved model continues to reproduce the supplied CSV read with the original pandas version."
+}

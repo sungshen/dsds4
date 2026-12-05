@@ -1,0 +1,51 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_LIMITS",
+  "events": 7,
+  "products": 17,
+  "checked_tifs": 50,
+  "source_sha256_checks": 50,
+  "downloaded_bytes": 541301256,
+  "mask_codes": {
+    "0": "outside supplied AOI",
+    "1": "no observation inside AOI",
+    "2": "SAR observed",
+    "3": "SCL vegetation",
+    "4": "SCL bare/nonvegetated",
+    "5": "SCL water",
+    "6": "SCL cloud/cirrus",
+    "7": "SCL cast/cloud shadow",
+    "8": "SCL snow/ice",
+    "9": "SCL saturated/unclassified/other"
+  },
+  "mask_grid": "native VV 10m or SCL 20m; projected CRS/transform recorded per product",
+  "no_unsupported_mosaic": true,
+  "no_sum_of_overlapping_tile_water_area": true,
+  "models_using_post_event_inputs": false,
+  "official_damage_labels_invented": false,
+  "limits": [
+    "Supplied AOI is an assumed disaster region, not an official inundation footprint",
+    "One observation per event; no pre-event reference and no Jan-Jun imagery for ARD branch training",
+    "SCL classes are product classifications, not independently verified water/damage labels",
+    "MNDWI withheld because calibration metadata conflicts"
+  ],
+  "sources": [
+    "https://drive.google.com/drive/folders/11HfONjPlDtiLH7X4E3Igjh17AfoHwQsy",
+    "https://sentiwiki.copernicus.eu/web/s2-processing",
+    "https://github.com/Element84/earth-search/blob/main/docs/collections/sentinel-2-l2a.md",
+    "https://github.com/Element84/earth-search/issues/71"
+  ],
+  "processing_version": "ard-case-review-v1",
+  "current_reproduction_script_sha256": "1951a24e63ec1937218bdf0309a451afc66719a7cc0c82f7ad0373bd171a07ff",
+  "mask_logic_sha256": "e0053b0b60b0c7345bb37160b41e323cc2188587952be24cd1576c9c039adc96",
+  "aoi_geometry_sha256": "5b52f1b68f747de18f83adfbfedac7dbd9c13abf06d472ee167824f05de11d09",
+  "source_is_user_shared_AOI_subset": true,
+  "analysis_runtime": {
+    "python": "3.11.17",
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "3.1.1",
+      "matplotlib": "3.11.2",
+      "rasterio": "1.4.4"
+    }
+  }
+}

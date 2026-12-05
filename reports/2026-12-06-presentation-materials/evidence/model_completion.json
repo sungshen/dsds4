@@ -1,0 +1,40 @@
+{
+  "status": "COMPLETE",
+  "run_fingerprint": "338abe7131133ca47ed0015cae903fcbb47f013d3900ba912a7e81a11d889273",
+  "years": [
+    2024,
+    2025
+  ],
+  "cases": 40,
+  "paired_comparisons": 20,
+  "fold_model_outputs": 140,
+  "unique_trained_models": 120,
+  "provided_original_runs": 10,
+  "maximum_concurrent_training_workers": 4,
+  "verified_evaluation_predictions": 26194240,
+  "identical_evaluation_keys_and_original_labels": true,
+  "baseline_errors_only_files": 20,
+  "all_error_comparison_files": 20,
+  "presentation_slides": 21,
+  "native_data_charts": 4,
+  "checksummed_files": 1313,
+  "data_source": "Team 1 numeric source plus full current R2 Gold snapshot",
+  "target": "damage_occurrence",
+  "regression_target_not_invented": true,
+  "original_learning_hyperparameters_matched": true,
+  "all_original_runtime_environments_bitwise_matched": false,
+  "logistic_convergence_limit_reached": 24,
+  "ard_events": 7,
+  "ard_products": 17,
+  "ard_tifs_verified": 50,
+  "ard_scope": "Retrospective source-pixel cases; not prior-day model inputs",
+  "additional_numeric_panel_verified_rows": 2601629,
+  "major_limits": [
+    "Single seed and fixed threshold",
+    "No independent-event split",
+    "Unknown product release time",
+    "Cloud/shadow QC unverified",
+    "Gold statistics + temporal CNN, not a spatial image CNN",
+    "VIIRS statistics and observation-presence flag added together; no content-only ablation"
+  ]
+}
